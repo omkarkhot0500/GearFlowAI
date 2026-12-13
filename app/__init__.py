@@ -1,0 +1,1 @@
+"""AutoCare AI backend package."""
