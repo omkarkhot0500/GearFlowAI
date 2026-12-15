@@ -1,4 +1,4 @@
-# AutoCare AI (Phase 1)
+# AutoCare AI
 
 Basic FastAPI backend with MongoDB Atlas connectivity for AutoCare AI.
 
